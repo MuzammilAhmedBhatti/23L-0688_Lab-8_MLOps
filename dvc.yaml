@@ -9,7 +9,7 @@ stages:
   features:
     cmd: python src/features.py --in_csv data/iris.csv --out_dir data --test_size ${features.test_size} --random_state ${features.random_state}
     deps:
-      - data/iris_dataset.csv
+      - data/pakistan_house_price.csv
       - src/features.py
     outs:
       - data/X_train.npy
