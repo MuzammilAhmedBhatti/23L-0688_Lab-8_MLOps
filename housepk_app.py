@@ -38,6 +38,10 @@ for feat in feature_list:
 app = Flask(__name__)
 app.config['TEMPLATES_AUTO_RELOAD'] = True
 
+@app.route('/')
+def home():
+    return "Welcome to HousePK"
+
 @app.route("/", methods=["GET"])
 def index():
     return render_template("index.html", feature_meta=feature_meta)
